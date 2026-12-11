@@ -165,7 +165,7 @@ author:
   credential: {{California Insurance License #0M12345}}
   bio_url: {{/team/zhang-ming}}        # a dedicated author page is best; write "none" if there isn't one
 
-reviewer:                              # delete the whole block if no real review happened; reason below
+reviewer:                              # optional public attribution for the specialist who reviewed the page
   name: {{Dr. Sarah Chen}}
   title: {{MD, Internal Medicine}}
   reviewed_on: {{2026-08-20}}
@@ -174,8 +174,7 @@ citations:
   - {{https://www.uscis.gov/…}}
   - {{https://www.healthcare.gov/…}}
 # Author: real name + title + verifiable credential. "The Acme editorial team" is not an author
-# The review must actually happen (R2 red line). Writing Dr. X when Dr. X never read the piece is fabricated credential endorsement —
-#   better no reviewer than one who never reviewed
+# Complete specialist review before publication (R2). Include the reviewer's name and actual review date when publicly credited.
 # citations use official sources: government sites, regulators, academic institutions, insurers' official policy pages
 
 # ---- T13 required when the page shows a product with pricing ----------------

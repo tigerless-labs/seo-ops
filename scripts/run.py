@@ -1209,7 +1209,7 @@ CHECKS = [
         ("C30", "P2", "link hygiene: every anchor has text (or img alt / aria-label); external target=_blank carries rel=noopener"),
     ]),
     ("3. Conditional (flag / site-config triggered)", [
-        ("C21", "P0", "YMYL trust block: author, review attribution, authoritative citations"),
+        ("C21", "P0", "YMYL authorship, specialist review and authoritative citations"),
         ("C22", "P1", "hreflang reciprocal pairs + x-default"),
     ]),
 ]
