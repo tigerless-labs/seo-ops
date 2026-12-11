@@ -47,7 +47,7 @@
 
 | ID | Priority | Check | Trigger | Verdict method | Layer |
 |---|---|---|---|---|---|
-| C21 | P0 | YMYL trust block: author, review attribution, authoritative citations | `ymyl=true` | before launch, walk C21's YMYL trust-block checklist (see references/checklist/references/C21.md) | human review |
+| C21 | P0 | YMYL authorship, specialist review and authoritative citations | `ymyl=true` | before launch, walk C21's YMYL trust-block checklist (see references/checklist/references/C21.md) | human review |
 | C22 | P1 | hreflang reciprocal pairs + x-default | site has a multi-language config | checker fetches every hreflang target URL found on sampled pages (must be 200, no redirect, no throttle); reciprocity closure + x-default remain manual | checker + human review |
 
 > Numbering discipline: IDs are **permanent** (referenced by the `checks` table and waivers): only extend (next is C31), never recycle, never renumber.

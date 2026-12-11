@@ -44,7 +44,7 @@
 
 | ID | Priority | Check | Result | Evidence | Docs |
 |---|---|---|---|---|---|
-| C21 | P0 | YMYL trust block: author, review attribution, authoritative citations | 👤 human review | before launch, walk… [full ↓](#c21) | [C21 docs](https://github.com/tigerless-labs/seo-ops/blob/main/references/checklist/references/C21.md) |
+| C21 | P0 | YMYL authorship, specialist review and authoritative citations | 👤 human review | before launch, walk… [full ↓](#c21) | [C21 docs](https://github.com/tigerless-labs/seo-ops/blob/main/references/checklist/references/C21.md) |
 | C22 | P1 | hreflang reciprocal pairs + x-default | 👤 human review | manually verify… [full ↓](#c22) | [C22 docs](https://github.com/tigerless-labs/seo-ops/blob/main/references/checklist/references/C22.md) |
 
 ## Evidence (complete, untruncated)
@@ -196,7 +196,7 @@ need-declaration (no rendering strategy declared in sites.yaml)
 
 ### C21
 
-**Check**: YMYL trust block: author, review attribution, authoritative citations
+**Check**: YMYL authorship, specialist review and authoritative citations
 
 **Evidence** (complete, untruncated):
 

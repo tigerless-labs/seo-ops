@@ -44,7 +44,7 @@
 
 | ID | Trigger | Supply | Downstream |
 |---|---|---|---|
-| T12 | `ymyl=true` ([T4](references/T4.md)) | author real name + title + credential; reviewer + review date (the review **actually happened**, R2); citations from official sources (domain ∈ allowlist) | C21 |
+| T12 | `ymyl=true` ([T4](references/T4.md)) | author real name + title + credential; specialist review (R2), with an optional public reviewer credit and actual review date; citations from official sources (domain ∈ allowlist) | C21 |
 | T13 | the page shows a product with pricing | human-readable fields — product name / selling points / price etc. (registered structured, JSON-LD reads its values from here) | C12 |
 
 > Numbering discipline matches the C set: T numbers are permanent, only append (next is T15),
